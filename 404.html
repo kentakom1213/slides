@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Redirecting...</title>
+  <script>
+    const path = location.pathname.replace(/^\/slides(?=\/|$)/, "");
+
+    location.replace(
+      "https://slides.kentakom1213.workers.dev" +
+      (path || "/") +
+      location.search +
+      location.hash
+    );
+  </script>
+</head>
+<body>
+  Redirecting...
+</body>
+</html>
